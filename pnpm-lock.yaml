@@ -9,8 +9,8 @@ dependencies:
     specifier: ^4.20.0
     version: 4.20.0
   uuid:
-    specifier: ^9.0.0
-    version: 9.0.0
+    specifier: ^14.0.0
+    version: 14.0.0
 
 packages:
 
@@ -395,8 +395,8 @@ packages:
       punycode: 2.3.0
     dev: false
 
-  /uuid@9.0.0:
-    resolution: {integrity: sha512-MXcSTerfPa4uqyzStbRoTgt5XIe3x5+42+q1sDuy3R5MDk66URdLMOZe5aPX/SQd+kuYAh0FdP/pO28IkQyTeg==}
+  /uuid@14.0.0:
+    resolution: {integrity: sha512-Qo+uWgilfSmAhXCMav1uYFynlQO7fMFiMVZsQqZRMIXp0O7rR7qjkj+cPvBHLgBqi960QCoo/PH2/6ZtVqKvrg==}
     hasBin: true
     dev: false
 
